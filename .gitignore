@@ -206,6 +206,7 @@ scripts/i18n/_pending-keys.json
 .claude/commands/port-upstream-issues-cc.md
 .claude/worktrees/
 .codegraph/
+graphify-out/
 
 # Test executable shims belong in the OS temporary directory, not the repository root
 /.fakebin-*/

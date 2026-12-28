@@ -1,0 +1,17 @@
+# Build or refresh the local graph with: graphify update . --no-cluster
+# Keep the Graphify graph to product code: tests, translations, docs and data are ~3/4 of the files.
+/tests/
+/docs/
+/skills/
+/changelog.d/
+/public/
+/config/
+/scripts/
+/packages/
+/.github/
+/@omniroute/
+/open-sse/vendor/
+/src/i18n/
+*.json
+*.md
+*.svg
